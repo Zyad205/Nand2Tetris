@@ -135,7 +135,6 @@ To Add capability like this I made Fanners
 -
 
 ## 23-11-2026
-## 21-11-2026
 - ### At page 46
 - ### Appendix 1 Done to A1.2
 - ### Appendix 2 Done to A2.2
@@ -155,3 +154,16 @@ To Add capability like this I made Fanners
 #### Add16
 ![alt text](image-31.png)
 -
+
+## 23-11-2026
+- ### At page 46
+- ### Appendix 1 Done to A1.2
+- ### Appendix 2 Done to A2.2
+
+#### INC2
+![alt text](image-32.png)
+-
+#### INC4
+![alt text](image-33.png)
+-
+Still can't figure out still how to implement the Inc16 
