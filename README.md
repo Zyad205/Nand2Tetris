@@ -155,7 +155,7 @@ To Add capability like this I made Fanners
 ![alt text](image-31.png)
 -
 
-## 23-11-2026
+## 18-12-2026
 - ### At page 46
 - ### Appendix 1 Done to A1.2
 - ### Appendix 2 Done to A2.2
@@ -167,3 +167,23 @@ To Add capability like this I made Fanners
 ![alt text](image-33.png)
 -
 Still can't figure out still how to implement the Inc16 
+
+## 19-12-2026
+- ### At page 46
+- ### Appendix 1 Done to A1.2
+- ### Appendix 2 Done to A2.2
+
+#### INC2
+![alt text](image-35.png)
+-
+#### INC4
+![alt text](image-34.png)
+-
+#### INC8
+![alt text](image-36.png)
+-
+#### INC16
+![alt text](image-37.png)
+-
+This was the hardest gate till now to make took over an hour and a half and that is this day only not the day before it, but I think I'm satisfied with the implementation as if follows other gates in the same way where two 2X gate can make 4X gate and so forth and first time using boolean algebra from logic circuits design course so it wasn't a waste of time
+
