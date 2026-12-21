@@ -194,3 +194,8 @@ Don't know why but starting working on the ALU late at night and I don't the cur
 #### SEMI-ALU
 ![alt text](image-38.png)
 -
+## 21-12-2026
+#### HACK
+![alt text](image-39.png)
+-
+I have exams so could't finish it today
