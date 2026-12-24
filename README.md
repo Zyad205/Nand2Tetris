@@ -199,3 +199,7 @@ Don't know why but starting working on the ALU late at night and I don't the cur
 ![alt text](image-39.png)
 -
 I have exams so could't finish it today
+## 24-12-2026
+#### HACK
+![alt text](image-40.png)
+The math exam destroyed my academic future so I finished the ALU
