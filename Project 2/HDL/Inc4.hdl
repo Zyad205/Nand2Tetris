@@ -1,0 +1,12 @@
+/**
+ * 4-bit incrementer:
+ * out = in + 1
+ */
+CHIP Inc4 {
+    IN in[4], inc;
+    OUT out[4], carry;
+
+    PARTS:
+        Inc2(in=in[0..1],  inc=inc, out=out[0..1], carry=c1);
+        Inc2(in=in[2..3] , inc=c1,  out=out[2..3], carry=carry);
+}

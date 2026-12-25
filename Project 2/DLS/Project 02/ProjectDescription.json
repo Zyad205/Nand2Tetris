@@ -1,0 +1,186 @@
+{
+  "ProjectName": "Project 02",
+  "DLSVersion_LastSaved": "2.1.6",
+  "DLSVersion_EarliestCompatible": "2.0.0",
+  "DLSVersion_LastSavedModdedVersion": "1.2.1",
+  "CreationTime": "2026-11-19T21:09:44.689+02:00",
+  "LastSaveTime": "2026-12-26T00:18:09.837+02:00",
+  "Prefs_MainPinNamesDisplayMode": 2,
+  "Prefs_ChipPinNamesDisplayMode": 1,
+  "Prefs_GridDisplayMode": 1,
+  "Prefs_Snapping": 2,
+  "Prefs_StraightWires": 2,
+  "Prefs_SimPaused": false,
+  "Prefs_SimTargetStepsPerSecond": 1000,
+  "Prefs_SimStepsPerClockTick": 250,
+  "Perfs_PinIndicators": 0,
+  "StepsRanSinceCreated": 151337800,
+  "TimeSpentSinceCreated": {
+    "StartFrom": "1.18:06:42.3800090"
+  },
+  "AllCustomChipNames":[
+    "NOT",
+    "AND",
+    "OR",
+    "XOR",
+    "MUX",
+    "DMUX",
+    "NOT16",
+    "AND8",
+    "AND16",
+    "OR4",
+    "OR8",
+    "OR16",
+    "MUX16",
+    "1=8-MERGE",
+    "OR8WAY",
+    "MUX4WAY16",
+    "1=16-MERGE",
+    "MUX8WAY16",
+    "MUX16WAY16",
+    "DMUX4WAY",
+    "DMUX8WAY",
+    "HALFADDER",
+    "FULLADDER",
+    "ADD4",
+    "ADD8",
+    "ADD16",
+    "ADD32",
+    "INC4",
+    "INC2",
+    "INC8",
+    "INC16",
+    "HACK",
+    "HACK-SIMPLE",
+    "AND4",
+    "AND2"
+  ],
+  "StarredList":[
+    {
+      "Name":"IN/OUT",
+      "IsCollection":true
+    },
+    {
+      "Name":"MERGE/SPLIT",
+      "IsCollection":true
+    },
+    {
+      "Name":"BASIC GATES",
+      "IsCollection":true
+    },
+    {
+      "Name":"MUXS",
+      "IsCollection":true
+    },
+    {
+      "Name":"ALU",
+      "IsCollection":true
+    },
+    {
+      "Name":"HACK",
+      "IsCollection":false
+    },
+    {
+      "Name":"BUS-16",
+      "IsCollection":false
+    },
+    {
+      "Name":"HACK-SIMPLE",
+      "IsCollection":false
+    }
+  ],
+  "ChipCollections":[
+    {
+      "Chips":["CLOCK","PULSE","KEY","3-STATE BUFFER"],
+      "IsToggledOpen":false,
+      "Name":"BASIC"
+    },
+    {
+      "Chips":["IN-1","IN-2","IN-4","IN-8","IN-16","IN-32","OUT-1","OUT-2","OUT-4","OUT-8","OUT-16","OUT-32"],
+      "IsToggledOpen":false,
+      "Name":"IN/OUT"
+    },
+    {
+      "Chips":["1-2BIT","1-4BIT","1-8BIT","1-16BIT","2-1BIT","4-8BIT","4-1BIT","8-4BIT","8-1BIT","8-16BIT","16-8BIT","1=8-MERGE","1=16-MERGE","16-32BIT","32-16BIT","16-1BIT","2-4BIT","4-2BIT"],
+      "IsToggledOpen":false,
+      "Name":"MERGE/SPLIT"
+    },
+    {
+      "Chips":["NAND","NOT","AND","AND2","AND4","OR","XOR","NOT16","AND8","AND16","OR4","OR8","OR16","OR8WAY"],
+      "IsToggledOpen":false,
+      "Name":"BASIC GATES"
+    },
+    {
+      "Chips":["BUZZER","BUTTON","DIPSWITCH","CONST","DETECTOR","RAM-8","EEPROM 256×16","TOUCHSCREEN RGB DISPLAY","SPS","RTC"],
+      "IsToggledOpen":false,
+      "Name":"OTHER"
+    },
+    {
+      "Chips":["MUX","DMUX","MUX16","MUX4WAY16","MUX8WAY16","MUX16WAY16","DMUX4WAY","DMUX8WAY"],
+      "IsToggledOpen":false,
+      "Name":"MUXS"
+    },
+    {
+      "Chips":["BUS-1","BUS-4","BUS-8","BUS-32","BUS-16","BUS-2"],
+      "IsToggledOpen":true,
+      "Name":"BUS"
+    },
+    {
+      "Chips":["7-SEGMENT","DOT DISPLAY","RGB DISPLAY","LED"],
+      "IsToggledOpen":false,
+      "Name":"DISPLAY"
+    },
+    {
+      "Chips":["ROM 256×16"],
+      "IsToggledOpen":false,
+      "Name":"MEMORY"
+    },
+    {
+      "Chips":["HALFADDER","FULLADDER","ADD4","ADD8","ADD16","ADD32","INC2","INC4","INC8","INC16","HACK","HACK-SIMPLE"],
+      "IsToggledOpen":false,
+      "Name":"ALU"
+    }
+  ],
+  "pinBitCounts":[
+    "1",
+    "4",
+    "8",
+    "32",
+    "16",
+    "2"
+  ],
+  "SplitMergePairs":[
+    {
+      "Key":"8",
+      "Value":"4"
+    },
+    {
+      "Key":"8",
+      "Value":"1"
+    },
+    {
+      "Key":"4",
+      "Value":"1"
+    },
+    {
+      "Key":"16",
+      "Value":"8"
+    },
+    {
+      "Key":"32",
+      "Value":"16"
+    },
+    {
+      "Key":"16",
+      "Value":"1"
+    },
+    {
+      "Key":"2",
+      "Value":"1"
+    },
+    {
+      "Key":"4",
+      "Value":"2"
+    }
+  ]
+}

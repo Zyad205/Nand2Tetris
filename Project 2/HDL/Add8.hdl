@@ -1,0 +1,13 @@
+/**
+ * 8-bit adder: Adds two 8-bit two's complement values.
+ * The most significant carry bit is ignored.
+ */
+CHIP Add8 {
+    IN a[8], b[8], cin;
+    OUT out[8], carry;
+
+    PARTS:
+        Add4(a=a[0..3], b=b[0..3], cin=cin, out=out[0..3], carry=c1);
+        Add4(a=a[4..7], b=b[4..7], cin=c1,  out=out[4..7], carry=carry);
+}
+

@@ -1,0 +1,12 @@
+/**
+ * 16-bit incrementer:
+ * out = in + 1
+ */
+CHIP Inc16 {
+    IN in[16];
+    OUT out[16];
+
+    PARTS:
+        Inc8(in=in[0..7],  inc=true, out=out[0..7], carry=c1);
+        Inc8(in=in[8..15], inc=c1,   out=out[8..15]);
+}

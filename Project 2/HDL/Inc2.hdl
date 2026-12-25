@@ -1,0 +1,12 @@
+/**
+ * 2-bit incrementer:
+ * out = in + 1
+ */
+CHIP Inc2 {
+    IN in[2], inc;
+    OUT out[2], carry;
+
+    PARTS:
+        HalfAdder(a=inc, b=in[0], sum=out[0], carry=c1);
+        HalfAdder(a=c1,  b=in[1], sum=out[1], carry=carry);
+}

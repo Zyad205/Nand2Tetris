@@ -203,3 +203,18 @@ I have exams so could't finish it today
 #### HACK
 ![alt text](image-40.png)
 The math exam destroyed my academic future so I finished the ALU
+
+## 25-12-2026
+# Chapter 2 is now done, finally onto memory🔥🔥🔥🔥🔥
+- ### At page 53
+- ### Appendix 1 Done to A1.2
+- ### Appendix 2 Done to A2.2
+
+#### Hack 
+![alt text](image-41.png)
+-
+#### Hack-Simple
+![alt text](image-42.png)
+-
+They are the same but one is more artistic and all of them are now implemented in hdl
+
