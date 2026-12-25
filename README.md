@@ -209,7 +209,10 @@ The math exam destroyed my academic future so I finished the ALU
 - ### At page 53
 - ### Appendix 1 Done to A1.2
 - ### Appendix 2 Done to A2.2
-
+#### Inc2
+![alt text](image-43.png)
+-
+Re-did it, always thought it was bad but now it's better
 #### Hack 
 ![alt text](image-41.png)
 -
