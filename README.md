@@ -187,7 +187,6 @@ Still can't figure out still how to implement the Inc16
 -
 https://github.com/user-attachments/assets/61f3a2e4-4e7d-42bf-b9b9-af36f7add49b
 
--
 This was the hardest gate till now to make took over an hour and a half and that is this day only not the day before it, but I think I'm satisfied with the implementation as if follows other gates in the same way where two 2X gate can make 4X gate and so forth and first time using boolean algebra from logic circuits design course so it wasn't a waste of time
 ## 21-12-2026
 Don't know why but starting working on the ALU late at night and I don't the current state is good and will be re-implemented 
