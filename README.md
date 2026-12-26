@@ -122,7 +122,7 @@ Finally finished Chapter 1 and Project 1 🥳
 -
 And with this DLS for Chapter 1 is Done onto HDL
 ### HDL
-Don't Should I add their implementation or not they are already stored in the repo in ./Project 1/HDL/*
+Don't Should I add their implementation or not they are already stored in the repo in ./Project 1/HDL/* (Really have no idea what I wrote here it was probably late at night)
 
 Something worth mentioning is Fanner8Bus and Fanner16Bus
 ![![alt text](image-24.png)](image-23.png)
